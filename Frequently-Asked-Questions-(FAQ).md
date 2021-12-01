@@ -1,1 +1,2 @@
-* Issue One
+* **Why does does my code deadlock/ hang/ wait indefinitely?** <br>
+  One possible reason for this could be that you use a system of processes where at least one of the processes is still waiting for a signal at its input port thus blocking downstream activity. This is a common issue while designing recurrent processes. For further understanding/clarification on this problem please refer to https://github.com/lava-nc/lava/issues/32 and https://github.com/lava-nc/lava/issues/100
