@@ -4,5 +4,5 @@
 * **Why are unit tests failing with the error `"ModuleNotFoundError: No module named 'lava.magma'"`?** <br>
   Please check that lava is installed, or python paths are setup correctly. One way of installing Lava is using pip: <br>`pip install .`
 # Processes
-* **Why does does my code deadlock/ hang/ wait indefinitely?** <br>
+* **Why does my code deadlock/ hang/ wait indefinitely?** <br>
   You could be using a system of processes containing one process that is waiting for a signal at its input port. While this process waits for a signal, it blocks downstream activity. This is a common issue while designing recurrent processes. For further understanding/clarification on this problem please refer to https://github.com/lava-nc/lava/issues/32 and https://github.com/lava-nc/lava/issues/100
