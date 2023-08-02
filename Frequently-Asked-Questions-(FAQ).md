@@ -13,3 +13,8 @@
 # Processes
 * **Why does my code deadlock/ hang/ wait indefinitely?** <br>
   You could be using a system of processes containing one process that is waiting for a signal at its input port. While this process waits for a signal, it blocks downstream activity. This is a common issue while designing recurrent processes. For further understanding/clarification on this problem please refer to https://github.com/lava-nc/lava/issues/32 and https://github.com/lava-nc/lava/issues/100
+
+# Git LFS
+* **Why does my `git push` fail with `Remote "origin" does not support the Git LFS locking API`?**
+  Lava repositories are not configured to support Git LFS locking. Enable `git push` by setting Git LFS locking verify to false and try again.
+  `git config lfs.https://github.com/lava-nc/lava.git/info/lfs.locksverify false`
