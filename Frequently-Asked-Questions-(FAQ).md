@@ -4,7 +4,7 @@
 * **Why are unit tests failing with the error `"ModuleNotFoundError: No module named 'lava.magma'"`?** <br>
   Please check that lava is installed, or python paths are setup correctly. One way of installing Lava is using pip: <br>`pip install .`
 * **Why does my poetry install fail with `DBusErrorResponse` or `ItemNotFoundException` when installing with poetry?** <br>
-  Sometimes this sufaces as `Cannot unlock keyring` or `Failed to create the collection: Prompt dismissed..`.
+  Sometimes this surfaces as `Cannot unlock keyring` or `Failed to create the collection: Prompt dismissed..`.
   Please try (in order of least to most heavy handed):
   * `PYTHON_KEYRING_BACKEND="keyring.backends.null.Keyring" poetry <command>`
   * `export PYTHON_KEYRING_BACKEND=keyring.backends.null.Keyring`
